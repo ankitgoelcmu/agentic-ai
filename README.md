@@ -114,6 +114,11 @@ For a comprehensive learning path, see `docs/learning-resources.md`.
    - Covers: 8 production failure modes encountered building this system
    - Solutions: How middleware, validation, and bounded execution prevent failures
 
+3. **How to Answer an AI System Design Interview Question**
+   - Medium: https://ankitgoelcmu.medium.com/how-to-answer-an-ai-system-design-interview-question-574fe4016e47
+   - Covers: a nine-step framework for AI system design interviews, with a worked retail example
+   - Practice cases: [applied-ai-system-design](https://github.com/ankitgoelcmu/applied-ai-system-design)
+
 **See `docs/thought-leadership.md`** for a comprehensive guide connecting these articles to the patterns and code in this repo.
 
 ## License
